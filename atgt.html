@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trang Web An Toàn Giao Thông</title>
+    <style>
+        /* CSS cho thiết kế hiện đại, responsive */
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+            color: #333;
+        }
+
+        header {
+            background-color: #007bff;
+            color: white;
+            padding: 15px;
+            text-align: center;
+        }
+
+        nav {
+            background-color: #333;
+            overflow: hidden;
+        }
+
+        nav a {
+            float: left;
+            display: block;
+            color: white;
+            text-align: center;
+            padding: 14px 16px;
+            text-decoration: none;
+        }
+
+        nav a:hover {
+            background-color: #ddd;
+            color: black;
+        }
+
+        .container {
+            padding: 20px;
+            max-width: 1200px;
+            margin: auto;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            background-color: white;
+            padding: 15px;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        }
+
+        form {
+            margin-top: 20px;
+        }
+
+        input[type="text"],
+        input[type="password"],
+        input[type="email"],
+        textarea {
+            width: 100%;
+            padding: 10px;
+            margin: 10px 0;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+        }
+
+        button {
+            background-color: #28a745;
+            color: white;
+            padding: 10px;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #218838;
+        }
+
+        footer {
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 10px;
+            position: fixed;
+            width: 100%;
+            bottom: 0;
+        }
+
+        /* Responsive design */
+        @media (max-width: 768px) {
+            nav a {
+                float: none;
+                width: 100%;
+            }
+
+            .grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>An Toàn Giao Thông Việt Nam</h1>
+        <p>Trang web cung cấp thông tin và hướng dẫn về an toàn khi tham gia giao thông.</p>
+    </header>
+
+    <!-- Navigation -->
+    <nav>
+        <a href="#trangchu">Trang Chủ</a>
+        <a href="#danhmuc">Danh Mục</a>
+        <a href="#timkiem">Tìm Kiếm</a>
+        <a href="#dangnhap">Đăng Nhập/Đăng Ký</a>
+        <a href="#lienhe">Liên Hệ</a>
+        <a href="#blog">Blog/Tin Tức</a>
+    </nav>
+
+    <!-- Trang Chủ -->
+    <section id="trangchu" class="container">
+        <h2>Trang Chủ</h2>
+        <p>Giới thiệu tổng quan: Trang web này nhằm nâng cao nhận thức về an toàn giao thông, bao gồm các quy tắc, mẹo
+            hay và tin tức liên quan. Các mục chính: Danh mục nội dung, Tìm kiếm, Đăng nhập, Liên hệ, Blog.</p>
+        <!-- Hình ảnh -->
+        <<img
+            src="https://thptthuanthanh3.bacninh.edu.vn/upload/63131/fck/27000714/anh-tranh-ve-an-toan-giao-thong-dep-nhat_110035460.jpg"
+            jsaction="" class="sFlh5c FyHeAf iPVvYb"
+            style="max-width: 800px; height: auto; margin: 20px auto; width: 100%;"
+            alt="Những bức tranh vẽ đề tài an toàn giao thông đẹp nhất" jsname="kn3ccd">
+            <!-- Video -->
+            <iframe width="100%" height="400" src="https://www.youtube.com/embed/9VcAMXMFOOY" title="Video An Toàn Giao Thông"
+                frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                allowfullscreen>
+            </iframe>
+            <!-- Audio -->
+            <audio controls>
+                <source src="https://www.w3schools.com/html/horse.mp3" type="audio/mpeg">
+                Trình duyệt của bạn không hỗ trợ audio.
+            </audio>
+    </section>
+
+    <!-- Danh Mục Nội Dung -->
+    <section id="danhmuc" class="container">
+        <h2>Danh Mục Nội Dung</h2>
+        <p>Hiển thị theo dạng lưới:</p>
+        <div class="grid">
+            <div class="card">
+                <h3>Quy Tắc Giao Thông</h3>
+                <ul>
+                    <li>Đèn tín hiệu</li>
+                    <li>Biển báo</li>
+                    <li>Quyền ưu tiên</li>
+                </ul>
+                <a href="https://en.wikipedia.org/wiki/Road_traffic_safety">Tìm hiểu thêm</a>
+            </div>
+            <div class="card">
+                <h3>Mẹo An Toàn</h3>
+                <ol>
+                    <li>Đội mũ bảo hiểm</li>
+                    <li>Không uống rượu lái xe</li>
+                    <li>Giữ khoảng cách</li>
+                </ol>
+                <table border="1" style="width:100%;">
+                    <tr>
+                        <th>Mẹo</th>
+                        <th>Mô Tả</th>
+                    </tr>
+                    <tr>
+                        <td>Mũ bảo hiểm</td>
+                        <td>Bảo vệ đầu</td>
+                    </tr>
+                    <tr>
+                        <td>Khoảng cách</td>
+                        <td>Tránh va chạm</td>
+                    </tr>
+                </table>
+            </div>
+            <div class="card">
+                <h3>Thống Kê</h3>
+                <p>Số vụ tai nạn: 10,000/năm.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Chức Năng Tìm Kiếm -->
+    <section id="timkiem" class="container">
+        <h2>Tìm Kiếm</h2>
+        <form action="#" method="get">
+            <input type="text" name="search" placeholder="Nhập từ khóa tìm kiếm...">
+            <button type="submit">Tìm Kiếm</button>
+        </form>
+        <p>Kết quả sẽ hiển thị ở đây (chức năng này có thể cần JavaScript để hoạt động đầy đủ).</p>
+    </section>
+
+    <!-- Hệ Thống Đăng Nhập/Đăng Ký -->
+    <section id="dangnhap" class="container">
+        <h2>Đăng Nhập/Đăng Ký</h2>
+        <form action="#" method="post">
+            <input type="email" name="email" placeholder="Email" required>
+            <input type="password" name="password" placeholder="Mật khẩu" required>
+            <button type="submit">Đăng Nhập</button>
+        </form>
+        <form action="#" method="post">
+            <input type="text" name="username" placeholder="Tên người dùng" required>
+            <input type="email" name="email" placeholder="Email" required>
+            <input type="password" name="password" placeholder="Mật khẩu" required>
+            <button type="submit">Đăng Ký</button>
+        </form>
+        <p>Lưu ý: Bảo mật thông tin người dùng bằng cách sử dụng HTTPS và mã hóa (trong thực tế).</p>
+    </section>
+
+    <!-- Trang Liên Hệ -->
+    <section id="lienhe" class="container">
+        <h2>Liên Hệ</h2>
+        <form action="#" method="post">
+            <input type="text" name="name" placeholder="Tên của bạn" required>
+            <input type="email" name="email" placeholder="Email" required>
+            <textarea name="message" placeholder="Tin nhắn" required></textarea>
+            <button type="submit">Gửi</button>
+        </form>
+        <p>Thông tin liên hệ: Email: info@antoangiaothong.vn | SĐT: 0123456789</p>
+    </section>
+
+    <!-- Tính Năng Bổ Sung: Blog/Tin Tức -->
+    <section id="blog" class="container">
+        <h2>Blog/Tin Tức</h2>
+        <p>Tin tức mới nhất về an toàn giao thông.</p>
+        <ul>
+            <li><a href="https://example.com/tin1">Tai nạn giảm 10% năm nay</a></li>
+            <li><a href="https://example.com/tin2">Chiến dịch đội mũ bảo hiểm</a></li>
+        </ul>
+        <p>Chức năng giỏ hàng/thanh toán có thể thêm nếu cần bán sách hướng dẫn (chưa triển khai).</p>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 An Toàn Giao Thông. All rights reserved.</p>
+    </footer>
+
+    <script>
+        // JavaScript đơn giản cho tìm kiếm (ví dụ)
+        document.querySelector('#timkiem form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert('Tìm kiếm: ' + this.search.value);
+        });
+    </script>
+
+</body>
+
+</html>
+thptthuanthanh3.bacninh.edu.vn
